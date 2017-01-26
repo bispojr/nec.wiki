@@ -5,4 +5,5 @@ Este seminário tem o propósito de apresentar a área de pesquisa em Educação
 ## Referências
 
 * FINCHER, Sally; PETRE, Marian (Ed.). [Computer science education research](https://www.amazon.com/Computer-Science-Education-Research-Fincher/dp/9026519699). CRC Press, 2004.
+* ROBINS, Anthony. [The ongoing challenges of computer science education research](http://www.tandfonline.com/doi/abs/10.1080/08993408.2015.1034350?journalCode=ncse20). Computer Science Education, v. 25, p. 115-119, 2015.
 * SPOHRER, James C.; SOLOWAY, Elliot; POPE, Edgar. [A goal/plan analysis of buggy Pascal programs](http://www.tandfonline.com/doi/abs/10.1207/s15327051hci0102_4). Human–Computer Interaction, v. 1, n. 2, p. 163-207, 1985.
