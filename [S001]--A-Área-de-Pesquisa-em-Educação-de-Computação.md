@@ -1,6 +1,6 @@
 ## Resumo 
 
-Este seminário tem o propósito de apresentar a área de pesquisa em Educação de Computação. Uma definição e uma caracterização da área será apresentada. A caracterização é dada através dos dez tópicos propostos por Fincher e Petre em seu livro "Computer Science Education Research".
+Este seminário tem o propósito de apresentar a área de pesquisa em Educação de Computação. Uma definição e uma caracterização da área será apresentada. A caracterização é dada através dos dez tópicos propostos por Fincher e Petre em seu livro "_Computer Science Education Research_".
 
 ## Referências
 
