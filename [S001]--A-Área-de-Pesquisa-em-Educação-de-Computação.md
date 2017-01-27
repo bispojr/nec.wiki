@@ -5,6 +5,7 @@ Este seminário tem o propósito de apresentar a área de pesquisa em Educação
 ## Referências
 
 * ALASBALI, Nada; BENATALLAH, Boualem. [Open source as an innovative approach in computer science education: A systematic review of advantages and challenges](http://ieeexplore.ieee.org/abstract/document/7375330/?reload=true). In: MOOCs, Innovation and Technology in Education (MITE), 2015 IEEE 3rd International Conference on. IEEE, 2015. p. 278-283.
+* BEN-ARI, Mordechai. [Constructivism in computer science education](https://john.cs.olemiss.edu/~hcc/researchMethods/notes/localcopy/constructivism_in_computer_science_education.pdf). Journal of Computers in Mathematics and Science Teaching, v. 20, n. 1, p. 45-74, 2001.
 * FINCHER, Sally; PETRE, Marian (Ed.). [Computer science education research](https://www.amazon.com/Computer-Science-Education-Research-Fincher/dp/9026519699). CRC Press, 2004.
 * ROBINS, Anthony. [The ongoing challenges of computer science education research](http://www.tandfonline.com/doi/abs/10.1080/08993408.2015.1034350?journalCode=ncse20). Computer Science Education, v. 25, p. 115-119, 2015.
 * SPOHRER, James C.; SOLOWAY, Elliot; POPE, Edgar. [A goal/plan analysis of buggy Pascal programs](http://www.tandfonline.com/doi/abs/10.1207/s15327051hci0102_4). Human–Computer Interaction, v. 1, n. 2, p. 163-207, 1985.
