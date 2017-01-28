@@ -1,8 +1,12 @@
-## Resumo 
+# Resumo 
 
 Este seminário tem o propósito de apresentar a área de pesquisa em Educação de Computação. Uma definição e uma caracterização da área será apresentada. A caracterização é dada através dos dez tópicos propostos por Fincher e Petre em seu livro "_Computer Science Education Research_".
 
-## Referências
+# Slides
+
+* [Baixe os slides aqui](https://github.com/bispojr/nec/blob/master/seminarios/001/slides.pptx?raw=true).
+
+# Referências
 
 * ALASBALI, Nada; BENATALLAH, Boualem. [Open source as an innovative approach in computer science education: A systematic review of advantages and challenges](http://ieeexplore.ieee.org/abstract/document/7375330/?reload=true). In: MOOCs, Innovation and Technology in Education (MITE), 2015 IEEE 3rd International Conference on. IEEE, 2015. p. 278-283.
 * BAKER, Dale Rose. [Equity issues in science education](http://link.springer.com/chapter/10.1007/978-94-6300-497-8_6). In: Understanding Girls. SensePublishers, 2016. p. 127-160.
