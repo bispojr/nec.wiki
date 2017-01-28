@@ -1,8 +1,20 @@
 # Eventos Nacionais
-## 25º WEI - Workshop sobre Educação em Computação (CSBC)
+## Simpósio Brasileiro de Informática na Educação (SBIE)
+* <del>14 de junho de 2016</del> - submissão de artigos
+
+## Workshop de Informática na Escola (WIE)
+* <del>07 de junho de 2016</del> - submissão de artigos
+
+## Concurso de TCC, Dissertações e Teses em Informática na Educação (CTD-IE)
+* <del>04 de julho de 2016</del> - submissão de trabalhos
+
+## Apps.Edu - Concurso Integrado de Desenvolvimento de Soluções de Tecnologia e Objetos de Aprendizagem para a Educação
+* <del>30 de junho de 2016</del> - submissão de trabalhos
+
+## WEI - Workshop sobre Educação em Computação (CSBC)
 * 20 de fevereiro de 2017 - Submissão das propostas - resumo (etapa 1)
 
-## 6º DesafIE! - Workshop de Desafios da Computação aplicada à Educação
+## DesafIE! - Workshop de Desafios da Computação aplicada à Educação
 * 12 de março de 2017
 
 # Eventos Internacionais
