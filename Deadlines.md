@@ -1,0 +1,9 @@
+== ICER Full Paper
+* 07 de abril de 2017 - Abstract submission 
+* 14 de abril de 2017 - Final full paper submission
+
+== ICER Doctoral Consortium
+* 19 de maio de 2017 - Doctoral Consortium submission
+
+== ICER Works in Progress, Posters, and Lightning Talks 
+* 16 de junho de 2017 - Doctoral Consortium submission
