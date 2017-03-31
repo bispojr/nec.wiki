@@ -7,6 +7,7 @@
 * [Simpósio Brasileiro de Informática na Educação (SBIE)](https://github.com/bispojr/nec/wiki/Simp%C3%B3sio-Brasileiro-de-Inform%C3%A1tica-na-Educa%C3%A7%C3%A3o-(SBIE))
 * [Workshop de Informática na Escola (WIE)](https://github.com/bispojr/nec/wiki/Workshop-de-Inform%C3%A1tica-na-Escola-(WIE))
 * [Apps.Edu](https://github.com/bispojr/nec/wiki/Apps.Edu)
+* [Concurso de Teses, Dissertações e TCC em Informática na Educação (CTD IE)](https://github.com/bispojr/nec/wiki/Concurso-de-Teses,-Disserta%C3%A7%C3%B5es-e-TCC-em-Inform%C3%A1tica-na-Educa%C3%A7%C3%A3o-(CTD---IE))
 
 # Educação
 * Jornadas de Investigación en Educación Superior (http://jies.cse.udelar.edu.uy/)
