@@ -1,9 +1,9 @@
 # Eventos Nacionais
 ## Simpósio Brasileiro de Informática na Educação (SBIE)
-* <del>14 de junho de 2016</del> - submissão de artigos
+* <del>15 de abril de 2017</del> - submissão de artigos (abstract)
 
 ## Workshop de Informática na Escola (WIE)
-* <del>07 de junho de 2016</del> - submissão de artigos
+* <del>02 de junho de 2016</del> - submissão de artigos
 
 ## Concurso de TCC, Dissertações e Teses em Informática na Educação (CTD-IE)
 * <del>04 de julho de 2016</del> - submissão de trabalhos
