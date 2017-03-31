@@ -4,6 +4,7 @@
 
 # Informática na Educação
 * Latin American Conference on Learning Technologies ([LACLO](http://laclo2017.lifia.info.unlp.edu.ar/)]
+* [Congresso Internacional de Informática Educativa (TISE)](https://github.com/bispojr/nec/wiki/Congresso-Internacional-de-Inform%C3%A1tica-Educativa-(TISE))
 * [Congresso Brasileiro de Informática da Educação (CBIE)](https://github.com/bispojr/nec/wiki/Congresso-Brasileiro-de-Inform%C3%A1tica-da-Educa%C3%A7%C3%A3o-(CBIE))
 * [Simpósio Brasileiro de Informática na Educação (SBIE)](https://github.com/bispojr/nec/wiki/Simp%C3%B3sio-Brasileiro-de-Inform%C3%A1tica-na-Educa%C3%A7%C3%A3o-(SBIE))
 * [Workshop de Informática na Escola (WIE)](https://github.com/bispojr/nec/wiki/Workshop-de-Inform%C3%A1tica-na-Escola-(WIE))
