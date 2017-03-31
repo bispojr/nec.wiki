@@ -5,6 +5,7 @@
 # Informática na Educação
 * Latin American Conference on Learning Technologies ([LACLO](http://laclo2017.lifia.info.unlp.edu.ar/)]
 * [Simpósio Brasileiro de Informática na Educação (SBIE)](https://github.com/bispojr/nec/wiki/Simp%C3%B3sio-Brasileiro-de-Inform%C3%A1tica-na-Educa%C3%A7%C3%A3o-(SBIE))
+* [Workshop de Informática na Escola (WIE)](https://github.com/bispojr/nec/wiki/Workshop-de-Inform%C3%A1tica-na-Escola-(WIE))
 
 # Educação
 * Jornadas de Investigación en Educación Superior (http://jies.cse.udelar.edu.uy/)
