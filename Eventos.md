@@ -1,2 +1,14 @@
+# Educação de Computação
 * ACM International Computing Education Research ([ICER](https://icer.hosting.acm.org/))
 * Conference on Integrating Technology into Computer Science Education ([ITiCSE](http://sigcse.org/sigcse/events/iticse))
+
+# Informática na Educação
+* Latin American Conference on Learning Technologies ([LACLO](http://laclo2017.lifia.info.unlp.edu.ar/)]
+
+# Educação
+* Jornadas de Investigación en Educación Superior (http://jies.cse.udelar.edu.uy/)
+
+# Computação e Outros
+* XVI Simpósio Brasileiro sobre Fatores Humanos em Sistemas Computacionais ([IHC2017](http://ihc2017.ihcbrasil.com/pt/home/))
+* I Workshop de TIC para Desenvolvimento ([WTICp/D](http://sbrc2017.ufpa.br/workshop/wticpd/))
+* 8º Simpósio de Tecnologia da Informação da Região Noroeste do Rio Grande do Sul (http://websites.setrem.com.br/stin)
