@@ -8,6 +8,7 @@
 * [Workshop de Informática na Escola (WIE)](https://github.com/bispojr/nec/wiki/Workshop-de-Inform%C3%A1tica-na-Escola-(WIE))
 * [Apps.Edu](https://github.com/bispojr/nec/wiki/Apps.Edu)
 * [Concurso de Teses, Dissertações e TCC em Informática na Educação (CTD IE)](https://github.com/bispojr/nec/wiki/Concurso-de-Teses,-Disserta%C3%A7%C3%B5es-e-TCC-em-Inform%C3%A1tica-na-Educa%C3%A7%C3%A3o-(CTD---IE))
+* [Jornada de Atualização em Informática em Educação (JAIE)](https://github.com/bispojr/nec/wiki/Jornada-de-Atualiza%C3%A7%C3%A3o-em-Inform%C3%A1tica-em-Educa%C3%A7%C3%A3o-(JAIE))
 
 # Educação
 * Jornadas de Investigación en Educación Superior (http://jies.cse.udelar.edu.uy/)
