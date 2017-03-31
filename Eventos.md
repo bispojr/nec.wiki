@@ -15,6 +15,7 @@
 * Jornadas de Investigación en Educación Superior (http://jies.cse.udelar.edu.uy/)
 
 # Computação e Outros
+* XIII Simpósio Brasileiro de Sistemas de Informação ([SBSI](http://sbsi2017.dcc.ufla.br)]
 * XVI Simpósio Brasileiro sobre Fatores Humanos em Sistemas Computacionais ([IHC2017](http://ihc2017.ihcbrasil.com/pt/home/))
 * I Workshop de TIC para Desenvolvimento ([WTICp/D](http://sbrc2017.ufpa.br/workshop/wticpd/))
 * 8º Simpósio de Tecnologia da Informação da Região Noroeste do Rio Grande do Sul (http://websites.setrem.com.br/stin)
